@@ -1,4 +1,4 @@
-\# Day 7 – Human-in-the-Loop AI Bakery Order Management
+\# Day 8 – Human-in-the-Loop AI Bakery Order Management
 
 
 
